@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:45:28.333Z",
+  "updatedAt": "2026-12-01T02:39:11.823Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -56,6 +56,24 @@
       "updatedAt": "2026-11-26T01:00:25.409Z"
     },
     {
+      "code": "psctbc612",
+      "platform": "foodpanda",
+      "title": "【外送-信用卡優惠】 「中信LinePay卡」：舊會員消費滿 260 元現折 20 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-01T02:39:11.823Z"
+    },
+    {
+      "code": "psctbce612",
+      "platform": "foodpanda",
+      "title": "【外送-信用卡優惠】 「中信LinePay卡」：舊會員於早餐時段(5:30-11:00)消費滿 200 元現折 15 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-01T02:39:11.823Z"
+    },
+    {
       "code": "天天取天天爽",
       "platform": "foodpanda",
       "title": "【自取】 指定餐廳 消費滿 260 / 360 元現折 80 / 110 元",
@@ -67,20 +85,20 @@
     {
       "code": "年末叫外送",
       "platform": "foodpanda",
-      "title": "【外送-指定店家】 精選餐廳 「pandapro」 消費滿 299 元享 2 次 85 折優惠，最高折 45 元",
+      "title": "【外送-指定店家】 精選餐廳 「pandapro」 消費滿 299 元享 2 次 85 折優惠，最高折抵 45 元",
       "category": "wallet",
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-01T00:45:28.333Z"
+      "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
       "code": "年末爽買",
       "platform": "foodpanda",
-      "title": "【商城-指定店家】 生鮮雜貨 平日消費滿 300/699/1099 元享 6/85/92 折優惠",
+      "title": "【商城-指定店家】 生鮮雜貨 平日消費滿 300 / 699 / 1099 元享 6 / 85 / 92 折優惠",
       "category": "wallet",
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-01T00:45:28.333Z"
+      "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
       "code": "年末買生鮮",
@@ -94,11 +112,11 @@
     {
       "code": "爽爽吃",
       "platform": "foodpanda",
-      "title": "【外送-指定店家】 精選餐廳 消費滿 260 / 360 元現折 80/110 元",
+      "title": "【外送-指定店家】 精選餐廳 消費滿 260 / 360 元現折 80 / 110 元",
       "category": "wallet",
       "expiresAt": "2026-12-15",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-01T00:45:28.333Z"
+      "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
       "code": "週二星享日",
