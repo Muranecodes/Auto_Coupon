@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:11:58.294Z",
+  "updatedAt": "2026-12-02T09:53:32.692Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -171,15 +171,6 @@
       "expiresAt": null,
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-12-01T23:11:58.294Z"
-    },
-    {
-      "code": "傳說補給到",
-      "platform": "ubereats",
-      "title": "【外送】 輸入折扣碼抽滿額折抵優惠",
-      "category": "wallet",
-      "expiresAt": "2026-12-01",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-11-26T01:00:25.409Z"
     },
     {
       "code": "十二享五",
@@ -389,13 +380,49 @@
       "updatedAt": "2026-12-01T00:45:28.333Z"
     },
     {
+      "code": "週三好取",
+      "platform": "ubereats",
+      "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-16",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-02T09:53:32.692Z"
+    },
+    {
       "code": "週三好吃",
       "platform": "ubereats",
       "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元",
       "category": "wallet",
-      "expiresAt": "2026-12-01",
+      "expiresAt": "2026-12-02",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-01T00:45:28.333Z"
+      "updatedAt": "2026-12-02T09:53:32.692Z"
+    },
+    {
+      "code": "週三好搶",
+      "platform": "ubereats",
+      "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-30",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-02T09:53:32.692Z"
+    },
+    {
+      "code": "週三好省",
+      "platform": "ubereats",
+      "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-23",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-02T09:53:32.692Z"
+    },
+    {
+      "code": "週三好點",
+      "platform": "ubereats",
+      "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-09",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-02T09:53:32.692Z"
     },
     {
       "code": "週二雙費零",
