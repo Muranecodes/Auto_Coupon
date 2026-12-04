@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:11:26.301Z",
+  "updatedAt": "2026-12-04T12:16:51.193Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -92,6 +92,15 @@
       "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
+      "code": "年末叫大苑子",
+      "platform": "foodpanda",
+      "title": "【外送-指定店家】 大苑子 指定專區品項享 1 次 8 折優惠，最高折抵 50 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-11",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-04T12:16:51.193Z"
+    },
+    {
       "code": "年末爽買",
       "platform": "foodpanda",
       "title": "【商城-指定店家】 生鮮雜貨 平日消費滿 300 / 699 / 1099 元享 6 / 85 / 92 折優惠",
@@ -108,6 +117,15 @@
       "expiresAt": "2027-01-03",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-01T00:45:28.333Z"
+    },
+    {
+      "code": "拉亞請你吃",
+      "platform": "foodpanda",
+      "title": "【自取-指定店家】 拉亞漢堡「pandapro」會員指定專區品項 0 元，1 張優惠碼限折抵單一品項，每人可用 1 次",
+      "category": "wallet",
+      "expiresAt": "2026-12-16",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-04T12:16:51.193Z"
     },
     {
       "code": "爽爽吃",
