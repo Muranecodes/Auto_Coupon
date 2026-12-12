@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:01:12.543Z",
+  "updatedAt": "2026-12-12T04:53:49.062Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -90,15 +90,6 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-01T02:39:11.823Z"
-    },
-    {
-      "code": "年末叫大苑子",
-      "platform": "foodpanda",
-      "title": "【外送-指定店家】 大苑子 指定專區品項享 1 次 8 折優惠，最高折抵 50 元",
-      "category": "wallet",
-      "expiresAt": "2026-12-11",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-04T12:16:51.193Z"
     },
     {
       "code": "年末爽買",
