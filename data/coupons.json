@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:09:57.544Z",
+  "updatedAt": "2026-12-16T05:26:55.353Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -92,6 +92,15 @@
       "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
+      "code": "年末叫必勝客",
+      "platform": "foodpanda",
+      "title": "【外送-指定店家】 必勝客 消費滿 399 元享 55 折優惠，最高折抵 180 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-30",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-16T05:26:55.353Z"
+    },
+    {
       "code": "年末爽買",
       "platform": "foodpanda",
       "title": "【商城-指定店家】 生鮮雜貨 平日消費滿 300 / 699 / 1099 元享 6 / 85 / 92 折優惠",
@@ -119,15 +128,6 @@
       "updatedAt": "2026-12-04T12:16:51.193Z"
     },
     {
-      "code": "爽爽吃",
-      "platform": "foodpanda",
-      "title": "【外送-指定店家】 精選餐廳 消費滿 260 / 360 元現折 80 / 110 元",
-      "category": "wallet",
-      "expiresAt": "2026-12-15",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-01T02:39:11.823Z"
-    },
-    {
       "code": "賜你大苑子",
       "platform": "foodpanda",
       "title": "【外送-指定店家】 大苑子 消費滿 85 元享 1 次 8 折優惠，最高折抵 50 元",
@@ -146,6 +146,15 @@
       "updatedAt": "2026-11-26T01:00:25.409Z"
     },
     {
+      "code": "2026恭喜得獎",
+      "platform": "ubereats",
+      "title": "【外送】 輸入折扣碼抽最高 7 折或滿額折抵優惠",
+      "category": "wallet",
+      "expiresAt": "2026-12-28",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-16T05:26:55.353Z"
+    },
+    {
       "code": "CUBE買優市",
       "platform": "ubereats",
       "title": "【商城-指定店家】 優市 綁定國泰世華 CUBE 信用卡消費滿 599 元現折 100 元，每人可用 1 次",
@@ -153,6 +162,15 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-11-26T01:00:25.409Z"
+    },
+    {
+      "code": "UE十歲",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 399 元享 1 次 85 折優惠，最高折抵 90 元",
+      "category": "wallet",
+      "expiresAt": "2026-12-20",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-16T05:26:55.353Z"
     },
     {
       "code": "UE慶生",
@@ -351,6 +369,15 @@
       "expiresAt": "2026-12-20",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-11-26T01:00:25.409Z"
+    },
+    {
+      "code": "就要吃鮭魚堡",
+      "platform": "ubereats",
+      "title": "【外送】 麥當勞 輸入折扣碼享鮭魚系列 85 折優惠；4 塊麥克雞塊享買 1 送 1 優惠；活動期間完成兩筆訂單抽 1000 元麥當勞現金禮券、500 元 Uber Cash",
+      "category": "wallet",
+      "expiresAt": "2027-01-12",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-16T05:26:55.353Z"
     },
     {
       "code": "年末開搶",
