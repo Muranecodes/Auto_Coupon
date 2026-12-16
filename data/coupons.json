@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:26:55.353Z",
+  "updatedAt": "2026-12-16T20:39:14.405Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -72,6 +72,15 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-01T02:39:11.823Z"
+    },
+    {
+      "code": "吉野家請你吃",
+      "platform": "foodpanda",
+      "title": "【自取-指定店家】 吉野家「pandapro」會員指定專區品項 0 元，1 張優惠碼限折抵單一品項，每人可用 1 次",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-16T20:39:14.405Z"
     },
     {
       "code": "天天取天天爽",
