@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:39:14.405Z",
+  "updatedAt": "2026-12-17T01:00:24.649Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -126,15 +126,6 @@
       "expiresAt": "2027-01-03",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-01T00:45:28.333Z"
-    },
-    {
-      "code": "拉亞請你吃",
-      "platform": "foodpanda",
-      "title": "【自取-指定店家】 拉亞漢堡「pandapro」會員指定專區品項 0 元，1 張優惠碼限折抵單一品項，每人可用 1 次",
-      "category": "wallet",
-      "expiresAt": "2026-12-16",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-04T12:16:51.193Z"
     },
     {
       "code": "賜你大苑子",
@@ -450,15 +441,6 @@
       "expiresAt": "2026-12-25",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-12-01T00:45:28.333Z"
-    },
-    {
-      "code": "週三好取",
-      "platform": "ubereats",
-      "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元 (分眾)",
-      "category": "wallet",
-      "expiresAt": "2026-12-16",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-09T03:20:39.431Z"
     },
     {
       "code": "週三好搶",
