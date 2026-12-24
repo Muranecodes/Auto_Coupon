@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:00:24.627Z",
+  "updatedAt": "2026-12-24T04:21:04.945Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -119,6 +119,15 @@
       "updatedAt": "2026-12-16T05:26:55.353Z"
     },
     {
+      "code": "年末吃漢堡王",
+      "platform": "foodpanda",
+      "title": "【外送-指定店家】 漢堡王 消費滿額享 65 折",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-24T04:21:04.945Z"
+    },
+    {
       "code": "年末爽買",
       "platform": "foodpanda",
       "title": "【商城-指定店家】 生鮮雜貨 平日消費滿 300 / 699 / 1099 元享 6 / 85 / 92 折優惠",
@@ -135,6 +144,15 @@
       "expiresAt": "2027-01-03",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-01T00:45:28.333Z"
+    },
+    {
+      "code": "肯德基請你吃",
+      "platform": "foodpanda",
+      "title": "【自取-指定店家】 肯德基「pandapro」會員指定專區品項 0 元，1 張優惠碼限折抵單一品項，每人可用 1 次",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-24T04:21:04.945Z"
     },
     {
       "code": "賜你大苑子",
@@ -216,6 +234,15 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-12-01T23:11:58.294Z"
+    },
+    {
+      "code": "十二吃點",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿額最高享 3 折優惠(苗栗縣、彰化縣、南投縣、嘉義市、嘉義縣、雲林縣、台南市、屏東縣、宜蘭縣)",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-24T04:21:04.945Z"
     },
     {
       "code": "十二喜五",
@@ -342,6 +369,15 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-11-26T01:00:25.409Z"
+    },
+    {
+      "code": "歲末好食",
+      "platform": "ubereats",
+      "title": "【外送】 LinePay 付款最高享 4 折優惠",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-24T04:21:04.945Z"
     },
     {
       "code": "玉山限定優惠",
