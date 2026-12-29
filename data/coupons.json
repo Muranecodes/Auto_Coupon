@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:03:56.973Z",
+  "updatedAt": "2026-12-29T05:26:20.557Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -54,6 +54,15 @@
       "expiresAt": null,
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-11-26T01:00:25.409Z"
+    },
+    {
+      "code": "groupbuy",
+      "platform": "foodpanda",
+      "title": "【外送-指定店家】 精選餐廳 團購人數達 3/4/5/8 人，滿 290/390/490/790 元享 92/9/85/8 折",
+      "category": "wallet",
+      "expiresAt": "2026-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-29T05:26:20.557Z"
     },
     {
       "code": "psctbc612",
@@ -168,9 +177,9 @@
       "platform": "ubereats",
       "title": "【外送】 輸入折扣碼抽最高 7 折或滿額折抵優惠",
       "category": "wallet",
-      "expiresAt": "2026-12-28",
+      "expiresAt": "2026-12-29",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-16T05:26:55.353Z"
+      "updatedAt": "2026-12-29T05:26:20.557Z"
     },
     {
       "code": "CUBE買優市",
