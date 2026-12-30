@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:26:20.557Z",
+  "updatedAt": "2026-12-30T00:11:19.642Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -171,15 +171,6 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-11-26T01:00:25.409Z"
-    },
-    {
-      "code": "2026恭喜得獎",
-      "platform": "ubereats",
-      "title": "【外送】 輸入折扣碼抽最高 7 折或滿額折抵優惠",
-      "category": "wallet",
-      "expiresAt": "2026-12-29",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-29T05:26:20.557Z"
     },
     {
       "code": "CUBE買優市",
@@ -414,15 +405,6 @@
       "expiresAt": "2026-12-30",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-12-09T03:20:39.431Z"
-    },
-    {
-      "code": "週二雙費零",
-      "platform": "ubereats",
-      "title": "【外送】 每週二消費滿 149 元享外送費與服務費折抵優惠，每人可用 15 次 (苗栗縣、彰化縣、南投縣、嘉義市及嘉義縣、雲林縣、屏東縣、宜蘭縣、基隆市、花蓮縣、台東縣、澎湖縣、金門縣)",
-      "category": "wallet",
-      "expiresAt": "2026-12-29",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-01T23:11:58.294Z"
     }
   ]
 }
