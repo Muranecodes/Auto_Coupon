@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:33:01.012Z",
+  "updatedAt": "2026-12-31T04:33:44.849Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -117,15 +117,6 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-01T02:39:11.823Z"
-    },
-    {
-      "code": "年末叫必勝客",
-      "platform": "foodpanda",
-      "title": "【外送-指定店家】 必勝客 消費滿 399 元享 55 折優惠，最高折抵 180 元",
-      "category": "wallet",
-      "expiresAt": "2026-12-30",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-16T05:26:55.353Z"
     },
     {
       "code": "年末吃漢堡王",
@@ -405,15 +396,6 @@
       "expiresAt": "2027-01-12",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-12-30T23:33:01.012Z"
-    },
-    {
-      "code": "週三好搶",
-      "platform": "ubereats",
-      "title": "【自取】 外帶自取消費滿 149 元享 1 次 5 折優惠，最高折抵 80 元 (分眾)",
-      "category": "wallet",
-      "expiresAt": "2026-12-30",
-      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-09T03:20:39.431Z"
     }
   ]
 }
