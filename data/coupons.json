@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:33:44.849Z",
+  "updatedAt": "2026-12-31T19:19:12.688Z",
   "coupons": [
     {
       "code": "11111111111",
@@ -74,6 +74,15 @@
       "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
+      "code": "psctbcd701",
+      "platform": "foodpanda",
+      "title": "【外送-信用卡優惠】 「中信LinePay卡」：舊會員美食外送、生鮮雜貨消費滿 300 元現折 30 元",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
       "code": "psctbce612",
       "platform": "foodpanda",
       "title": "【外送-信用卡優惠】 「中信LinePay卡」：舊會員於早餐時段(5:30-11:00)消費滿 200 元現折 15 元",
@@ -83,6 +92,15 @@
       "updatedAt": "2026-12-01T02:39:11.823Z"
     },
     {
+      "code": "psctbcp701",
+      "platform": "foodpanda",
+      "title": "【外送-信用卡優惠】 「中信LinePay卡」：舊會員外帶自取消費滿 200 元現折 20 元",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
       "code": "吉野家請你吃",
       "platform": "foodpanda",
       "title": "【自取-指定店家】 吉野家「pandapro」會員指定專區品項 0 元，1 張優惠碼限折抵單一品項，每人可用 1 次",
@@ -90,6 +108,15 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
       "updatedAt": "2026-12-16T20:39:14.405Z"
+    },
+    {
+      "code": "大苑子咩問題",
+      "platform": "foodpanda",
+      "title": "【外送-指定店家】 大苑子 消費滿 85 元享 8 折優惠，最高折抵 50 元",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
     },
     {
       "code": "天天取天天爽",
@@ -114,9 +141,9 @@
       "platform": "foodpanda",
       "title": "【外送-指定店家】 精選餐廳 「pandapro」 消費滿 299 元享 2 次 85 折優惠，最高折抵 45 元",
       "category": "wallet",
-      "expiresAt": "2026-12-31",
+      "expiresAt": "2027-01-03",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-12-01T02:39:11.823Z"
+      "updatedAt": "2026-12-31T19:19:12.688Z"
     },
     {
       "code": "年末吃漢堡王",
@@ -159,9 +186,9 @@
       "platform": "foodpanda",
       "title": "【外送-指定店家】 星巴克 每週二於【限時優惠專區】消費滿 279 元現折 70 元",
       "category": "wallet",
-      "expiresAt": "2026-12-31",
+      "expiresAt": "2027-01-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/foodpanda-coupon-code/",
-      "updatedAt": "2026-11-26T01:00:25.409Z"
+      "updatedAt": "2026-12-31T19:19:12.688Z"
     },
     {
       "code": "CUBE買優市",
@@ -171,6 +198,132 @@
       "expiresAt": "2026-12-31",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-11-26T01:00:25.409Z"
+    },
+    {
+      "code": "一享五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (澎湖縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一吃五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (南投縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一喜五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (雲林縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一好五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (彰化縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一想五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (台東縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一愛五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (基隆市)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一月來外帶",
+      "platform": "ubereats",
+      "title": "【自取】 「Uber One會員」外帶自取消費滿 179 元享 5 次 7 折優惠，最高折抵 60 元",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一月會員點",
+      "platform": "ubereats",
+      "title": "【外送】 「Uber One 會員」消費滿 399 元享 2 次 0 元外送費和服務費",
+      "category": "wallet",
+      "expiresAt": "2027-01-15",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一有五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (金門縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一狂五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (屏東縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一省五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (宜蘭縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一訂五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (花蓮縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一飽五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (嘉義市、嘉義縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "一點五折",
+      "platform": "ubereats",
+      "title": "【外送】 消費滿 149 元享 4 次 5 折優惠，最高折抵 80 元 (苗栗縣)",
+      "category": "wallet",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
     },
     {
       "code": "中華電信十一月生快",
@@ -344,6 +497,15 @@
       "updatedAt": "2026-12-23T04:14:38.416Z"
     },
     {
+      "code": "新年省70",
+      "platform": "ubereats",
+      "title": "【商城-指定店家】 優市「Uber One會員」消費滿 799 元現折 70 元",
+      "category": "wallet",
+      "expiresAt": "2027-01-11",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
       "code": "朋友吃美食",
       "platform": "ubereats",
       "title": "【外送】 輸入折扣碼抽滿額折抵優惠 (苗栗縣、彰化縣、南投縣、嘉義縣市、雲林縣、台南市、屏東縣、宜蘭縣)",
@@ -380,13 +542,22 @@
       "updatedAt": "2026-11-26T01:00:25.409Z"
     },
     {
+      "code": "羊羊得180",
+      "platform": "ubereats",
+      "title": "【商城-指定店家】 優市「Uber One會員」消費滿 1499 元享 9 折優惠，最高折抵 180 元",
+      "category": "wallet",
+      "expiresAt": "2027-01-11",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
       "code": "跨年來買優",
       "platform": "ubereats",
-      "title": "【商城-指定店家】 優市「Uber One會員」消費滿 899 元現折 500 元",
+      "title": "【商城-指定店家】 優市「Uber One會員」消費滿 899 元享 9 折優惠，最高折抵 500 元",
       "category": "wallet",
       "expiresAt": "2027-01-07",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
-      "updatedAt": "2026-12-28T04:03:56.973Z"
+      "updatedAt": "2026-12-31T19:19:12.688Z"
     },
     {
       "code": "迎新來點",
@@ -396,6 +567,24 @@
       "expiresAt": "2027-01-12",
       "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
       "updatedAt": "2026-12-30T23:33:01.012Z"
+    },
+    {
+      "code": "週二吃飽",
+      "platform": "ubereats",
+      "title": "【外送】 每週二消費滿 149 元享 15 次 0 元外送費與服務費 (苗栗縣、彰化縣、南投縣、嘉義市及嘉義縣、雲林縣、屏東縣、宜蘭縣、基隆市、花蓮縣、台東縣、澎湖縣、金門縣)",
+      "category": "wallet",
+      "expiresAt": "2027-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
+    },
+    {
+      "code": "週六吃飽",
+      "platform": "ubereats",
+      "title": "【外送】 每週六消費滿 149 元享 15 次 0 元外送費與服務費 (苗栗縣、彰化縣、南投縣、嘉義市及嘉義縣、雲林縣、屏東縣、宜蘭縣、基隆市、花蓮縣、台東縣、澎湖縣、金門縣)",
+      "category": "wallet",
+      "expiresAt": "2027-12-31",
+      "sourceUrl": "https://www.callingtaiwan.com.tw/ubereats%E5%84%AA%E6%83%A0-%E6%9C%80%E6%96%B0%E9%A4%90%E5%BB%B3%E5%A4%96%E9%80%81%E9%A6%96%E8%B3%BC%E5%84%AA%E6%83%A0%E5%BA%8F%E8%99%9F-%E6%8A%98%E6%89%A3%E7%A2%BC-%E6%8E%A8%E8%96%A6%E7%A2%BC/",
+      "updatedAt": "2026-12-31T19:19:12.688Z"
     }
   ]
 }
